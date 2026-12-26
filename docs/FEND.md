@@ -86,3 +86,6 @@ In 2026-02 N25 CT13 writes:
 > it could be letters and numbers in order (A to Z; 0 to9) being put there as peaks to refer to as an alphabet when reading the more random section of peaks
 
 [![fend.peaks.webp](fend.peaks.webp)](fend.peaks.full.webp)
+
+# Links
+* [Poem](poem)
