@@ -207,6 +207,8 @@ The subsequent discovery of [audio composites](audio_composites) seems to contra
 
 The discovery of [Stabilitory Newing](Stabilitory_newing) composites in 2025 and [poem](poem) in 2026 conversely authenticate the message.
 
+A match was similarly found for the *terrain details* in [Harvest](HARVEST).
+
 ## Poll
 A 2026 community poll on Discord had the majority of votes as *I am mostly satisfied with Answers as the resolution to UFSC*. The second most-voted option was *I am mostly dissatisfied with Answers as the resolution to UFSC*. One person voted *fully satisfied with Answers*.
 
