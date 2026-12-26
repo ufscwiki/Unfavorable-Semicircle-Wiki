@@ -23,11 +23,11 @@ The *hidden poem* mentioned in [Answers](ANSWERS) was found in December 2026.
 >> A time for new ages, comes wind of silence \
 >> For the lost past, is a answer to hope \
 >> The future has penmanship \
->> Ink of its work aas already been split. \
+>> Ink of its work aas already been split.
 
 Video excerpt at <https://github.com/ufscwiki/Unfavorable-Semicircle-Wiki/blob/master/docs/poem.mp4>.
 
-> if anyone wants to contribute, heres the github repo i've been working in: https://github.com/MaheshNat/unfavorable-semicircle/tree/main
+> if anyone wants to contribute, heres the github repo i've been working in: https://github.com/MaheshNat/unfavorable-semicircle/
 
 ## Jeeves IV
 > The poem is encoded in the format that @mnat specified in FEND 5, 7, 9, 12 and 14, in FOND 0 through 7, and in MAX TEND. The actual audio with the poem is identical within each series, but it is different across groups
@@ -61,7 +61,7 @@ Video excerpt at <https://github.com/ufscwiki/Unfavorable-Semicircle-Wiki/blob/m
 >> A time for new ages comes at a cost and wind of silence \
 >> For the lost past is a answer to hope \
 >> The future has penmanship  \
->> Ink of its work has already been split \
+>> Ink of its work has already been split
 
 > The full cleaned up version goes:
 > 
@@ -83,7 +83,7 @@ Video excerpt at <https://github.com/ufscwiki/Unfavorable-Semicircle-Wiki/blob/m
 >> A time for new ages comes at a cost and wind of silence \
 >> For the lost past is a answer to hope \
 >> The future has penmanship \
->> Ink of its work has already been split \
+>> Ink of its work has already been split
 >
 > The poem repeats several times throughout its audio, at 0:00, 0:15:08, 0:26:53, 0:38:38, 0:51:33, 0:54:21, 1:15:14 and 1:26:59. I attached the copy at 0:00.
 
