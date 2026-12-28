@@ -11,7 +11,7 @@ On March 3, 2016, Unfavorable Semicircle was discovered on Twitter and on a new 
 
 On 2017 the channel [deleted itself](RESET_STRANGE_YD) and its Twitter account. The Twitter account was later reopened and linked to other You Tube account whose "[real](Google_Plus#G.2B_post_4)" authenticity has been debated.
 
-In June 2022 a tweet by @unfavorablesem asked for a list of community-questions. Answers were posted a week later.
+In June 2022 a tweet by [@unfavorablesem](Real_and_Fake_channels) asked for a list of community-questions. [Answers](ANSWERS) were posted a week later.
 
 Major discoveries are still being made every year by fans even past a decade of active investigation! This wiki aims to document them.
 
