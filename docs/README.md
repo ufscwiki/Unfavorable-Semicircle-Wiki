@@ -21,13 +21,13 @@ Major discoveries are still being made every year by fans even past a decade of 
 - [Time-line](Timeline)
 - [Video archives](archives)
 - [Astrology](Astrology)
-- [Composites](Composite_visual_overview):
+- [Composites](Composite_visual_overview)
     - [Audio composites](audio_composites)
     - [Video composites](Video_Composites)
         - [Creating composites](Creating_a_Composite_Image)
         - [3D composites](3D_Composite)
         - [Recursive composites](recursive_composites)
-- Lists:
+- Lists
     - [Series](List_of_Series)
     - [Independent videos](List_of_videos_without_series)
     - [Theories](List_of_Theories)
