@@ -17,7 +17,6 @@ Major discoveries are still being made every year by fans even past a decade of 
 
 # Pages
 - [History](History_and_background)
-- [Authenticity](Real_and_Fake_channels)
 - [Time-line](Timeline)
 - [Video archives](archives)
 - [Astrology](Astrology)
@@ -28,6 +27,7 @@ Major discoveries are still being made every year by fans even past a decade of 
         - [3D composites](3D_Composite)
         - [Recursive composites](recursive_composites)
 - Lists
+    - [Channels](Real_and_Fake_channels)
     - [Series](List_of_Series)
     - [Independent videos](List_of_videos_without_series)
     - [Theories](List_of_Theories)
