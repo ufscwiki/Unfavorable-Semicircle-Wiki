@@ -1,5 +1,5 @@
 # Unfavorable Semicircle
-Unfavorable Semicircle was the name of a channel on You Tube which garnered attention for the huge number of videos it published and the unusual nature of the videos over the course of a year. 
+Unfavorable Semicircle was the name of [a channel on You Tube](Real_and_Fake_channels) which garnered attention for the huge number of videos it published and the unusual nature of the videos over the course of a year. 
 
 The account went live on March 30, 2015 and began posting extremely frequently, with two or three videos being published every two minutes.
 
