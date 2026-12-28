@@ -1,5 +1,5 @@
 # Unfavorable Semicircle
-Unfavorable Semicircle was the name of a channel on You Tube which garnered attention for the huge number of videos it published and the unusual nature of the videos over the course of a year. 
+Unfavorable Semicircle was the name of [a channel on You Tube](Real_and_Fake_channels) which garnered attention for the huge number of videos it published and the unusual nature of the videos over the course of a year. 
 
 The account went live on March 30, 2015 and began posting extremely frequently, with two or three videos being published every two minutes.
 
@@ -7,11 +7,11 @@ Tens of thousands of videos were posted on the channel while it was active, some
 
 The channel garnered much attention and curiosity after one of its videos was posted to Reddit and soon hit the mainstream news on February 22nd. On February 25, 2016, the channel had been terminated by You Tube.
 
-On March 3, 2016, Unfavorable Semicircle was discovered on Twitter and on a new You Tube account after decoding a [post](Google_Plus#G.2B_post_1) on the Google Plus page that was linked to the Original YouTube channel.
+On March 2016 a decoded post from an account on [Google Plus](Google_Plus) that was linked to the original channel led to the discovery of a new [Twitter](Twitter) and You Tube. [Stabilitory Newing](Stabilitory_newing) too started uploading on September and was mentioned and later confirmed via G+.
 
 On 2017 the channel [deleted itself](RESET_STRANGE_YD) and its Twitter account. The Twitter account was later reopened and linked to other You Tube account whose "[real](Google_Plus#G.2B_post_4)" authenticity has been debated.
 
-In June 2022 a tweet by [@unfavorablesem](Twitter) asked for a list of community-questions. [Answers](ANSWERS) were posted a week later.
+In June 2022 a tweet asked for a list of community-questions. [Answers](ANSWERS) were posted a week later.
 
 Major discoveries are still being made every year by fans even past a decade of active investigation! This wiki aims to document them.
 
