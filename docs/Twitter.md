@@ -1,8 +1,6 @@
 # Twitter
 
-[@unfavorablesemi](https://twitter.com/unfavorablesemi) or
-@Unfavorablesem is a twitter account associated with the creator(s) of
-Unfavorable Semicircle.
+[@unfavorablesemi](https://twitter.com/unfavorablesemi) or [@Unfavorablesem](https://twitter.com/unfavorablesem) is a twitter account associated with the creator(s) of Unfavorable Semicircle.
 
 ## Background and history
 
