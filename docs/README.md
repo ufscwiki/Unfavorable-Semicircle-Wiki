@@ -45,6 +45,8 @@ Coding; video editing; sound engineering and more are employed in this investiga
 ## Links
 * **Discord**, <https://discord.gg/0153LdFL1F3RQmns9>
 * Reddit, <https://reddit.com/r/UnfavorableSemicircle>
+* [Repository](https://github.com/MaheshNat/unfavorable-semicircle/) and [agentic skill](https://github.com/MaheshNat/unfavorable-semicircle/blob/main/.agents/skills/ufsc-research/SKILL.md) by Mahesh Natamai
+* [Repository](https://github.com/baldrickoflittlefaith/unfavorable-semicircle) and [wiki](https://baldrickoflittlefaith.github.io/unfavorable-semicircle/) by Jeeves IV
 
 ## Contributing
 This wiki was migrated from the original MediaWiki to Github Pages.
